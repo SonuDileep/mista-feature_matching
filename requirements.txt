@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+opencv-python
+einops
+h5py
+poselib   # LO-RANSAC for the MegaDepth-1500 protocol
